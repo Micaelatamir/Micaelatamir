@@ -49,7 +49,7 @@ Estudante de Engenharia de Software no Centro Universitário Anhanguera.
 
 ---
 
-## 📌 Projetos em destaque
+##  Projetos em destaque
 
 ### [CV Match AI](https://github.com/Micaelatamir/cv-match-ai)
 API REST que analisa a compatibilidade entre um currículo e uma vaga, identifica as competências que faltam e gera sugestões de melhoria com LLM. Feita com Python, FastAPI, PostgreSQL, scikit-learn (TF-IDF) e Docker, com upload de PDF, script de automação em lote e CI com testes automatizados.
